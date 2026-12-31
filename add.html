@@ -1,4 +1,30 @@
-<header class="top"><a class="brand" href="index.html">{{site}}</a><nav aria-label="둘러보기"><a href="index.html#house">이야기 집</a></nav></header>
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>새 이야기 넣기 — 처음과 끝, 그리고 그 사이</title>
+<meta name="description" content="하루 한 편, 마음에 남는 이야기를 그림과 함께 읽습니다.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="처음과 끝, 그리고 그 사이">
+<meta property="og:title" content="새 이야기 넣기 — 처음과 끝, 그리고 그 사이">
+<meta property="og:description" content="하루 한 편, 마음에 남는 이야기를 그림과 함께 읽습니다.">
+<meta property="og:url" content="https://mathlhk15-glitch.github.io/life-stories-365/add.html">
+<meta property="og:image" content="https://mathlhk15-glitch.github.io/life-stories-365/001.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#24385a">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=415fd961">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@400;600&display=swap" media="print" onload="this.media='all'">
+<script>try{var p=JSON.parse(localStorage.getItem('ms-set')||'{}'),d=document.documentElement;p.theme&&(d.dataset.theme=p.theme);p.face&&(d.dataset.face=p.face);p.size&&d.style.setProperty('--fs',p.size+'px')}catch(e){}</script>
+</head>
+<body class="add">
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<header class="top"><a class="brand" href="index.html">처음과 끝, 그리고 그 사이</a><nav aria-label="둘러보기"><a href="index.html#house">이야기 집</a></nav></header>
 <main id="main" class="page">
 <h1>새 이야기 넣기</h1>
 <p>제목과 본문만 있으면 됩니다. 나머지는 비워 두어도 글이 올라갑니다. 여기에 적은 내용은 GitHub에 저장하기 전까지 어디에도 전송되지 않습니다.</p>
@@ -16,8 +42,20 @@
 </form>
 <h2>GitHub에 올리기</h2>
 <div class="acts"><button class="btn" type="button" id="go">복사하고 GitHub 열기</button><button class="btn ghost" type="button" id="dl">파일로 받기</button></div>
-<ol><li>‘복사하고 GitHub 열기’를 누르면 파일 이름이 채워진 새 글 화면이 열립니다. 본문 칸이 비어 있으면 붙여 넣으세요.</li><li>오른쪽 위 <strong>Commit changes</strong>를 두 번 누르면 끝입니다. 1~3분 뒤 목차, 검색, 오늘의 이야기, 공유 주소에 함께 나타납니다.</li><li>그림을 넣으려면 <a id="artl" target="_blank" rel="noopener">art 폴더</a>에 <strong id="artn"></strong>처럼 같은 번호로 올립니다. 없으면 같은 주제의 그림을 빌려 씁니다.</li></ol>
+<ol><li>‘복사하고 GitHub 열기’를 누르면 파일 이름이 채워진 새 글 화면이 열립니다. 본문 칸이 비어 있으면 붙여 넣으세요.</li><li>오른쪽 위 <strong>Commit changes</strong>를 두 번 누르면 끝입니다. 1~3분 뒤 이 사이트의 목차, 검색, 오늘의 이야기, 공유 주소에 함께 나타납니다.</li><li>그림을 넣으려면 <a id="artl" target="_blank" rel="noopener">저장소의 파일 올리기 화면</a>에 <strong id="artn"></strong>처럼 같은 번호로 올립니다. 없으면 같은 주제의 그림을 빌려 씁니다.</li></ol>
 <h2>AI에게 정리를 맡길 때</h2>
 <p>원고와 함께 아래 문구를 보내면 바로 올릴 수 있는 파일 내용을 받습니다.</p>
 <pre id="ai"></pre><button class="btn ghost" type="button" id="aic">문구 복사</button>
 </main>
+
+<footer class="foot">
+<p class="fn">처음과 끝, 그리고 그 사이</p>
+<nav aria-label="책 안내"><a href="book-open.html">책을 열며</a><a href="book-close.html">닫는 글　처음과 끝, 그리고 그 사이</a><a href="book-guide.html">함께 읽는 자리</a><a href="book-year.html">한 해 돌아보기와 인사말</a><a href="book-notes.html">작품과 참고 자료</a></nav>
+<p>읽은 표시와 글자 설정은 이 기기의 브라우저에만 남습니다.</p>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="settings.js"></script>
+<script src="stories.js?v=415fd961"></script>
+<script src="app.js?v=415fd961"></script>
+</body>
+</html>
