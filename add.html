@@ -1,0 +1,23 @@
+<header class="top"><a class="brand" href="index.html">{{site}}</a><nav aria-label="둘러보기"><a href="index.html#house">이야기 집</a></nav></header>
+<main id="main" class="page">
+<h1>새 이야기 넣기</h1>
+<p>제목과 본문만 있으면 됩니다. 나머지는 비워 두어도 글이 올라갑니다. 여기에 적은 내용은 GitHub에 저장하기 전까지 어디에도 전송되지 않습니다.</p>
+<p id="stat" class="stat"></p>
+<form id="f" onsubmit="return false">
+<div class="two"><label>번호<input id="a-n" type="number" min="1" inputmode="numeric"></label><label>제목 <em>필수</em><input id="a-t"></label></div>
+<label>본문 <em>필수</em><textarea id="a-b" rows="14" placeholder="문단 사이는 한 줄 비워 주세요"></textarea></label>
+<label>마지막 한 줄<input id="a-q" placeholder="다 읽은 뒤 펼쳐 보는 문장"></label>
+<label>한줄소개<input id="a-h" placeholder="결말을 말하지 않는 한 문장"></label>
+<label>뿌리<input id="a-o" placeholder="예) 이솝우화 각색, 작자 미상, 창작"></label>
+<label>묶음<input id="a-p" list="parts" placeholder="고르거나 새로 쓰기"><datalist id="parts"></datalist></label>
+<fieldset><legend>주제</legend><div id="a-th"></div></fieldset>
+<fieldset><legend>마음</legend><div id="a-mo"></div></fieldset>
+<fieldset><legend>나눌 자리</legend><div id="a-si"></div></fieldset>
+</form>
+<h2>GitHub에 올리기</h2>
+<div class="acts"><button class="btn" type="button" id="go">복사하고 GitHub 열기</button><button class="btn ghost" type="button" id="dl">파일로 받기</button></div>
+<ol><li>‘복사하고 GitHub 열기’를 누르면 파일 이름이 채워진 새 글 화면이 열립니다. 본문 칸이 비어 있으면 붙여 넣으세요.</li><li>오른쪽 위 <strong>Commit changes</strong>를 두 번 누르면 끝입니다. 1~3분 뒤 목차, 검색, 오늘의 이야기, 공유 주소에 함께 나타납니다.</li><li>그림을 넣으려면 <a id="artl" target="_blank" rel="noopener">art 폴더</a>에 <strong id="artn"></strong>처럼 같은 번호로 올립니다. 없으면 같은 주제의 그림을 빌려 씁니다.</li></ol>
+<h2>AI에게 정리를 맡길 때</h2>
+<p>원고와 함께 아래 문구를 보내면 바로 올릴 수 있는 파일 내용을 받습니다.</p>
+<pre id="ai"></pre><button class="btn ghost" type="button" id="aic">문구 복사</button>
+</main>

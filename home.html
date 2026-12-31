@@ -1,0 +1,36 @@
+<header class="top"><a class="brand" href="index.html">{{site}}</a>
+<nav aria-label="둘러보기"><a href="#mood">마음으로 고르기</a><a href="#house">이야기 집</a><a href="#find">찾기</a></nav></header>
+<main id="main">
+<section class="today" aria-labelledby="tt">
+<a class="canvas" id="tlink" href="s/{{id}}.html" tabindex="-1" aria-hidden="true"><img id="timg" src="img/{{id}}.jpg" alt="" width="1200" height="750"></a>
+<div class="say">
+<p class="date" id="tdate">오늘의 이야기</p>
+<h1 id="tt">{{t}}</h1>
+<p class="hook" id="thook">{{h}}</p>
+<div class="acts"><a class="btn" id="tgo" href="s/{{id}}.html">읽기 <span id="tmin">{{m}}분</span></a><button class="btn ghost" id="other" type="button">다른 이야기</button></div>
+<p class="resume" id="resume" hidden></p>
+</div>
+</section>
+<section class="mood" id="mood" aria-labelledby="mh">
+<h2 id="mh">지금 어떤 마음이신가요?</h2>
+<div class="feels" id="feels" role="group" aria-label="마음 고르기"></div>
+<div class="rows" id="moodout" aria-live="polite"></div>
+</section>
+<section class="house" id="house" aria-labelledby="hh">
+<div class="roof" aria-hidden="true"><svg viewBox="0 0 1200 170" preserveAspectRatio="none"><path d="M0 170 L150 30 L1050 30 L1200 170Z" fill="#7c3f36"/><path d="M880 30 V0 h70 V30Z" fill="#5d2f2a"/></svg></div>
+<div class="wall">
+<div class="hhead"><h2 id="hh">이야기 집</h2><p id="lit">{{count}}개의 창이 있습니다. 한 편을 읽을 때마다 불이 하나씩 켜집니다.</p>
+<div class="seg" id="seg" role="group" aria-label="창 골라 보기"><button type="button" data-f="all" aria-pressed="true">모두</button><button type="button" data-f="new" aria-pressed="false">아직 안 읽은</button><button type="button" data-f="fav" aria-pressed="false">담아 둔</button></div>
+<nav class="jump" aria-label="층 바로 가기">{{jump}}</nav></div>
+{{house}}
+<p class="none" id="none" hidden></p>
+</div>
+</section>
+<section class="find" id="find" aria-labelledby="fh">
+<h2 id="fh">찾기</h2>
+<label class="q"><span class="vh">제목과 본문에서 찾기</span><input id="q" type="search" placeholder="목수, 감사, 어머니처럼 떠오르는 말" autocomplete="off"></label>
+<div class="sel"><label>어디에서 나눌까요 <select id="si"><option value="">모든 자리</option></select></label><label>주제 <select id="th"><option value="">모든 주제</option></select></label><label>길이 <select id="len"><option value="">상관없음</option></select></label></div>
+<p id="fcount" aria-live="polite"></p>
+<div class="rows" id="fout"></div>
+</section>
+</main>
